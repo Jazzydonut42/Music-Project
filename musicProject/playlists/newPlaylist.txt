@@ -1,0 +1,5 @@
+audio\distant_nemesis-SYNTHETIC2.mp3
+audio\industrial_caverns-Kubbi.mp3
+audio\mesmerizing_midnight-OcularNebula.mp3
+audio\storm_eagle-MyNewSoundtrack.mp3
+audio\where_phantoms_sleep_04-deadmau5.mp3
